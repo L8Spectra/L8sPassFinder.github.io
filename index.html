@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>L8SPassFinder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <main class="container">
+
+        <header class="hero">
+            <h1>L8'S PassFinder</h1>
+            <p>Search a Roblox user and browse every gamepass they've created for a specific game.</p>
+        </header>
+
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Roblox Username"
+                autocomplete="off"
+            >
+
+            <button id="searchButton">
+                Search
+            </button>
+
+        </section>
+
+        <section id="loading" class="loading hidden">
+            Searching...
+        </section>
+
+        <section id="results" class="results">
+            <!-- Gamepass cards appear here -->
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-left">
+                <span>© 2026 L8SPassFinder</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Discord</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+                <a href="https://github.com/yourusername/passhub" target="_blank">GitHub</a>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
