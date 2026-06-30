@@ -39,7 +39,7 @@ async function run() {
 ========================= */
 
 async function getUserId(username) {
-    const res = await fetch("http://localhost:3000/user", {
+    const res = await fetch("https://l8spassfinder-github-io.onrender.com/user", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
